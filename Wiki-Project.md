@@ -26,4 +26,7 @@ Welcome to the gui-1h2018-12 wiki!
 Интерфейс, как хранятся данные, какие данные 
 Типы данных: Строки
 Как хранятся: Иерархические списки, база данных
+
+Архитектура:
+
 ![ModelViewController](https://github.com/moevm/gui-1h2018-12/blob/master/ModelViewController.png)
