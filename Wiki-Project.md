@@ -26,4 +26,4 @@ Welcome to the gui-1h2018-12 wiki!
 Интерфейс, как хранятся данные, какие данные 
 Типы данных: Строки
 Как хранятся: Иерархические списки, база данных
-![ModelViewController](https://drive.google.com/open?id=1g9O1HPF6yXqBj-rsBxELDv1jSMSFDtOv)
+![](https://drive.google.com/open?id=1g9O1HPF6yXqBj-rsBxELDv1jSMSFDtOv)
