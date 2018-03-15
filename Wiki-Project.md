@@ -35,6 +35,7 @@ Welcome to the gui-1h2018-12 wiki!
 Интерфейс приложения:
 ![interface1](https://github.com/moevm/gui-1h2018-12/blob/master/interface1.png)
 ![interface2](https://github.com/moevm/gui-1h2018-12/blob/master/interface2.png)
+![interface3](https://github.com/moevm/gui-1h2018-12/blob/master/family.png)
 Архитектура:
 
 ![ModelViewController](https://github.com/moevm/gui-1h2018-12/blob/master/ModelViewController.png)
