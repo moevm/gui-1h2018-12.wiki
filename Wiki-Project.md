@@ -38,4 +38,4 @@ Welcome to the gui-1h2018-12 wiki!
 ![interface3](https://github.com/moevm/gui-1h2018-12/blob/master/family.png)
 Архитектура:
 
-![ModelViewController](https://github.com/moevm/gui-1h2018-12/blob/master/Снимок%20экрана%20(68).png)
+![ModelViewController](https://github.com/moevm/gui-1h2018-12/blob/master/ControllerModelView.png)
